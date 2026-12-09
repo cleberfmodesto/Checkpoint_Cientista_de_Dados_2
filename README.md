@@ -3,17 +3,17 @@
 Projeto completo de Ciência de Dados desenvolvido para o **Checkpoint Cientista de Dados — Nível 2**, analisando o conjunto [`electric_vehicle_analytics.csv`](electric_vehicle_analytics.csv) (3.000 veículos elétricos, 2015–2024).
 
 - **Fonte original dos dados:** [Kaggle — Electric Vehicle Analytics Dataset](https://www.kaggle.com/datasets/khushikyad001/electric-vehicle-analytics-dataset)
-- **Notebook principal:** [`ev_analytics_checkpoint2.ipynb`](ev_analytics_checkpoint2.ipynb)
+- **Notebook principal:** [`Checkpoint_Cientista_de_Dados_EVs_v2.ipynb`](Checkpoint_Cientista_de_Dados_EVs_v2.ipynb)
 
 ## Estrutura do Repositório
 
 ```text
 .
-├── ev_analytics_checkpoint2.ipynb   # Notebook principal executado (Partes 1, 2 e 3)
-├── electric_vehicle_analytics.csv   # Base de dados (3.000 registros x 25 colunas)
-├── requirements.txt                 # Dependências Python
-├── README.md                        # Documentação e autoavaliação
-└── .gitignore                       # Exclusão de ambiente virtual e arquivos temporários
+├── Checkpoint_Cientista_de_Dados_EVs_v2.ipynb  # Notebook principal executado (Partes 1, 2 e 3)
+├── electric_vehicle_analytics.csv              # Base de dados (3.000 registros x 25 colunas)
+├── requirements.txt                            # Dependências Python
+├── README.md                                   # Documentação e autoavaliação
+└── .gitignore                                  # Exclusão de ambiente virtual e arquivos temporários
 ```
 
 ## Como Executar
@@ -26,12 +26,12 @@ Requer **Python 3.12+** e os pacotes listados em [`requirements.txt`](requiremen
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-jupyter notebook ev_analytics_checkpoint2.ipynb
+jupyter notebook Checkpoint_Cientista_de_Dados_EVs_v2.ipynb
 ```
 
 ### Google Colab
 
-1. Faça upload de `ev_analytics_checkpoint2.ipynb` e `electric_vehicle_analytics.csv` no ambiente do Colab (na mesma pasta `/content/`).
+1. Faça upload de `Checkpoint_Cientista_de_Dados_EVs_v2.ipynb` e `electric_vehicle_analytics.csv` no ambiente do Colab (na mesma pasta `/content/`).
 2. Execute todas as células sequencialmente (`Ambiente de execução > Executar tudo`).
 
 ## Principais Resultados
